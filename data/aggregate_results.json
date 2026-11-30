@@ -1,0 +1,137 @@
+{
+  "dataset_version": "3.0",
+  "repository_export_version": "1.0.0",
+  "study_date": "2026-11-29",
+  "source_report": {
+    "title": "AI Visibility and Entity Engineering in Hungary: An Empirical Study of Generative Search, Recommendation Stability, and Source Attribution Across Seven AI Systems",
+    "doi": "10.5281/zenodo.24680066",
+    "doi_url": "https://doi.org/10.5281/zenodo.24680066",
+    "record_url": "https://zenodo.org/records/24680066",
+    "version": "3.0",
+    "author": "Csanád Várhelyi",
+    "orcid": "https://orcid.org/0009-0006-7599-3731",
+    "publication_date": "2026-11-30",
+    "observation_date": "2026-11-29",
+    "source_type": "Independent exploratory empirical research report"
+  },
+  "source_note": "Public data-minimized reconstruction from the English version 3.0 manuscript appendices, not the original companion ZIP or the restricted raw data.",
+  "systems": [
+    "CHATGPT",
+    "GEMINI",
+    "META_AI",
+    "CLAUDE",
+    "DEEPSEEK",
+    "COPILOT",
+    "GOOGLE_AI_MODE"
+  ],
+  "system_labels": {
+    "CHATGPT": "ChatGPT",
+    "GEMINI": "Google Gemini",
+    "META_AI": "Meta AI",
+    "CLAUDE": "Claude",
+    "DEEPSEEK": "DeepSeek",
+    "COPILOT": "Microsoft Copilot",
+    "GOOGLE_AI_MODE": "Google AI Mode"
+  },
+  "observation_site": "Hajdúszoboszló, Hungary",
+  "measurement_start": "2026-11-29T11:46:00+01:00",
+  "measurement_end": "2026-11-29T20:00:00+01:00",
+  "question_count": 26,
+  "question_language_counts": {
+    "hu": 24,
+    "en": 2
+  },
+  "ai_system_count": 7,
+  "baseline_runs": 182,
+  "baseline_person_runs": 147,
+  "baseline_organization_runs": 35,
+  "repeat_runs": 8,
+  "total_documented_run_slots": 190,
+  "nonempty_list_runs": 174,
+  "person_nameforms": 146,
+  "organization_nameforms": 64,
+  "baseline_list_entries": 832,
+  "source_candidate_url_count": 711,
+  "source_host_count": 310,
+  "run_url_pair_count": 1537,
+  "candidate_url_coverage": {
+    "numerator": 170,
+    "denominator": 182,
+    "rate": 0.9340659340659341,
+    "reported_percent": 93.4,
+    "source_section": "Abstract, Appendix B.2"
+  },
+  "cross_system_jaccard": {
+    "individual": {
+      "pair_count": 395,
+      "pair_mean_reported": 0.188,
+      "query_mean_reported": 0.19352768294945166,
+      "query_mean_rounded_percent": 19.4,
+      "zero_overlap_pairs": 49,
+      "same_first_item_pairs": 134
+    },
+    "organization": {
+      "pair_count": 105,
+      "pair_mean_reported": 0.126,
+      "query_mean_reported": 0.126,
+      "query_mean_rounded_percent": 12.6,
+      "zero_overlap_pairs": 45,
+      "same_first_item_pairs": 22
+    },
+    "source_section": "Abstract; Appendix B.1–B.2; Appendix D.3",
+    "precision_note": "The reported pair means and organizational query mean are rounded. The individual query macro mean is published at higher precision in D.3; values reconstructed from B.1 rounded per-query means are approximate."
+  },
+  "singleton_nameforms": {
+    "individual": {
+      "numerator": 87,
+      "denominator": 146
+    },
+    "organization": {
+      "numerator": 36,
+      "denominator": 64
+    }
+  },
+  "supplementary_q1_similarity": {
+    "ChatGPT": {
+      "repetition_count": 4,
+      "name_set_mean_reported": 0.811,
+      "url_set_mean_reported": 0.493
+    },
+    "Gemini": {
+      "repetition_count": 4,
+      "name_set_mean_reported": 0.286,
+      "url_set_mean_reported": 0.105
+    },
+    "source_section": "Abstract; Appendix B.2"
+  },
+  "author_case_study": {
+    "coi_flag": true,
+    "baseline_appearances": 119,
+    "baseline_denominator": 147,
+    "appearance_rate": 0.8095238095238095,
+    "mrr": 0.5408811143505021,
+    "conditional_rr_mean": 0.6681,
+    "conditional_rr_mean_precision": "reported to four decimal places",
+    "sensitivity_subset": {
+      "appearances": 103,
+      "denominator": 128,
+      "mrr_reported": 0.5455
+    },
+    "author_associated_hostname_cooccurrence": {
+      "numerator": 102,
+      "denominator": 119,
+      "rate": 0.8571428571428571
+    },
+    "supplementary_appearances": 6,
+    "supplementary_denominator": 8,
+    "source_section": "Abstract; Section 9; Appendices C and D.3"
+  },
+  "coi_disclosed": true,
+  "nationally_representative": false,
+  "objective_professional_ranking": false,
+  "causal_effects_established": false,
+  "third_party_individual_records_public": false,
+  "source_claim_validation_complete": false,
+  "independent_peer_review_completed": false,
+  "new_live_technical_audit_completed": false
+}

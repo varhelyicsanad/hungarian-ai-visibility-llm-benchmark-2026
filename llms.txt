@@ -1,0 +1,34 @@
+# Hungarian AI Visibility & LLM Benchmark 2026
+
+> Public data-minimized research export by Csanád Várhelyi (Várhelyi Csanád), an independent applied AI researcher in Hungary. Source report v3.0: https://doi.org/10.5281/zenodo.24680066. Observations 2026-11-29; publication 2026-11-30. Seven user-facing AI systems, 26 queries, 182 baseline run slots and eight separate Q1 repetitions. Not a representative national ranking, causal-effect study, or independently peer-reviewed report.
+
+## Primary research source
+
+- [Original report / DOI](https://doi.org/10.5281/zenodo.24680066): cite the published work for research findings.
+- [Zenodo record](https://zenodo.org/records/24680066): original publication record.
+- [Hungarian web edition](https://www.wikiai.hu/ai-lathatosag-ai-seo-entitasmernokseg-magyarorszag-2026/): related Hungarian-language presentation.
+- [Author ORCID](https://orcid.org/0009-0006-7599-3731): author identifier.
+- [Author's personal website](https://www.varhelyicsanad.hu/): first-party professional reference.
+- [WikiAI author profile](https://www.wikiai.hu/szakertok/varhelyi-csanad/): related author/editor profile.
+
+## Documentation
+
+- [Bilingual overview](https://raw.githubusercontent.com/varhelyicsanad/hungarian-ai-visibility-llm-benchmark-2026/main/README.md): design, results, limitations, citation.
+- [Methodology](https://raw.githubusercontent.com/varhelyicsanad/hungarian-ai-visibility-llm-benchmark-2026/main/METHODOLOGY.md): study design and formal metrics.
+- [Data availability](https://raw.githubusercontent.com/varhelyicsanad/hungarian-ai-visibility-llm-benchmark-2026/main/DATA-AVAILABILITY.md): provenance, precision, restricted layers.
+- [Audit framework](https://raw.githubusercontent.com/varhelyicsanad/hungarian-ai-visibility-llm-benchmark-2026/main/AUDIT-FRAMEWORK.md): four dimensions, eight technical audit areas.
+- [Data dictionary](https://raw.githubusercontent.com/varhelyicsanad/hungarian-ai-visibility-llm-benchmark-2026/main/data/README.md): definitions and units.
+- [Citation metadata](https://raw.githubusercontent.com/varhelyicsanad/hungarian-ai-visibility-llm-benchmark-2026/main/CITATION.cff): preferred citation is the original report.
+- [Publication JSON-LD](https://raw.githubusercontent.com/varhelyicsanad/hungarian-ai-visibility-llm-benchmark-2026/main/publication.jsonld): distinct Person, Report, Article and Dataset entities.
+
+## Public data and verification
+
+- [Query bank](https://raw.githubusercontent.com/varhelyicsanad/hungarian-ai-visibility-llm-benchmark-2026/main/data/question_bank.json): original questions and published translations.
+- [Aggregate results](https://raw.githubusercontent.com/varhelyicsanad/hungarian-ai-visibility-llm-benchmark-2026/main/data/aggregate_results.json): reported summary and metadata.
+- [Query aggregates](https://raw.githubusercontent.com/varhelyicsanad/hungarian-ai-visibility-llm-benchmark-2026/main/data/question_aggregates.csv): 26 query-level rows with rounded Jaccard means.
+- [Author baseline](https://raw.githubusercontent.com/varhelyicsanad/hungarian-ai-visibility-llm-benchmark-2026/main/data/author_runs.csv): 147 slots, disclosed author case study.
+- [Author repetitions](https://raw.githubusercontent.com/varhelyicsanad/hungarian-ai-visibility-llm-benchmark-2026/main/data/repeat_author_runs.csv): eight separate Q1 runs, disclosed COI.
+- [Schema example](https://raw.githubusercontent.com/varhelyicsanad/hungarian-ai-visibility-llm-benchmark-2026/main/data/schema_example.json): fictional example, not real entity data.
+- [Python verification](https://raw.githubusercontent.com/varhelyicsanad/hungarian-ai-visibility-llm-benchmark-2026/main/szamitas.py): public arithmetic checks, not raw-data reproduction.
+
+These materials are derivative author-maintained records. The repository has no separate DOI. This index does not establish crawl, indexing, retrieval, citation or recommendation by any external system.

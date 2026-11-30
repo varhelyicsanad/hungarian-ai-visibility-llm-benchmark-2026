@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: "If you use these research materials, please cite the original DOI-identified report using the preferred citation."
+title: "Hungarian AI Visibility & LLM Benchmark 2026: public aggregate data and documentation"
+type: dataset
+authors:
+  - family-names: "Várhelyi"
+    given-names: "Csanád"
+    orcid: "https://orcid.org/0009-0006-7599-3731"
+version: "1.0.0"
+date-released: 2026-11-30
+url: "https://github.com/varhelyicsanad/hungarian-ai-visibility-llm-benchmark-2026"
+repository-code: "https://github.com/varhelyicsanad/hungarian-ai-visibility-llm-benchmark-2026"
+abstract: "Data-minimized research documentation reconstructed from the public version 3.0 report appendices. Includes 26 queries, query-level aggregates, disclosed author case-study positions, and an arithmetic verification script. Not a separately DOI-registered dataset."
+keywords:
+  - "AI visibility"
+  - "AI SEO"
+  - "generative engine optimization (GEO)"
+  - "answer engine optimization (AEO)"
+  - "AI optimization (AIO)"
+  - "large language model optimization (LLMO)"
+  - "entity engineering"
+  - "entity resolution"
+  - "LLM-first web architecture"
+  - "retrieval-augmented generation (RAG)"
+  - "information retrieval"
+  - "knowledge graphs"
+  - "JSON-LD"
+  - "Hungary"
+  - "AI visibility audit"
+preferred-citation:
+  type: report
+  title: "AI Visibility and Entity Engineering in Hungary: An Empirical Study of Generative Search, Recommendation Stability, and Source Attribution Across Seven AI Systems"
+  authors:
+    - family-names: "Várhelyi"
+      given-names: "Csanád"
+      orcid: "https://orcid.org/0009-0006-7599-3731"
+  year: 2026
+  month: 11
+  version: "3.0"
+  doi: "10.5281/zenodo.24680066"
+  url: "https://doi.org/10.5281/zenodo.24680066"
+  publisher:
+    name: "Zenodo"

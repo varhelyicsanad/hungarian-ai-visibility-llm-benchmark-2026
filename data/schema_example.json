@@ -1,0 +1,78 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://example.org/#organization",
+      "name": "Example Company",
+      "url": "https://example.org/",
+      "employee": {
+        "@id": "https://example.org/#person"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://example.org/#person",
+      "name": "Example Specialist",
+      "worksFor": {
+        "@id": "https://example.org/#organization"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://example.org/szolgaltatas/#service",
+      "name": "Example Audit",
+      "serviceType": "Technical information architecture audit",
+      "provider": {
+        "@id": "https://example.org/#organization"
+      },
+      "url": "https://example.org/szolgaltatas/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://example.org/#website",
+      "name": "Example Professional Website",
+      "url": "https://example.org/",
+      "publisher": {
+        "@id": "https://example.org/#organization"
+      },
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://example.org/szolgaltatas/#webpage",
+      "url": "https://example.org/szolgaltatas/",
+      "isPartOf": {
+        "@id": "https://example.org/#website"
+      },
+      "mainEntity": {
+        "@id": "https://example.org/szolgaltatas/#service"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://example.org/kutatas/#article",
+      "headline": "Example Research Publication",
+      "inLanguage": "en-US",
+      "author": {
+        "@id": "https://example.org/#person"
+      },
+      "about": {
+        "@type": "DefinedTerm",
+        "name": "AI visibility"
+      },
+      "isBasedOn": {
+        "@id": "https://example.org/adatok/#dataset"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://example.org/adatok/#dataset",
+      "name": "Example Aggregate Dataset",
+      "creator": {
+        "@id": "https://example.org/#person"
+      },
+      "description": "Fictional example illustrating distinct document and dataset identifiers."
+    }
+  ]
+}

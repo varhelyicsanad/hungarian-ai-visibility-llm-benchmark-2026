@@ -1,0 +1,256 @@
+{
+  "dataset_version": "3.0",
+  "repository_export_version": "1.0.0",
+  "study_date": "2026-11-29",
+  "source_report": {
+    "title": "AI Visibility and Entity Engineering in Hungary: An Empirical Study of Generative Search, Recommendation Stability, and Source Attribution Across Seven AI Systems",
+    "doi": "10.5281/zenodo.24680066",
+    "doi_url": "https://doi.org/10.5281/zenodo.24680066",
+    "record_url": "https://zenodo.org/records/24680066",
+    "version": "3.0",
+    "author": "Csanád Várhelyi",
+    "orcid": "https://orcid.org/0009-0006-7599-3731",
+    "publication_date": "2026-11-30",
+    "observation_date": "2026-11-29",
+    "source_type": "Independent exploratory empirical research report"
+  },
+  "source_note": "Public data-minimized reconstruction from the English version 3.0 manuscript appendices, not the original companion ZIP or the restricted raw data.",
+  "source_section": "Appendix A, pp. 46–51",
+  "transcription_note": "Original wording and published English translations are preserved with page-wrapping whitespace normalized; English originals have no redundant translation.",
+  "questions": [
+    {
+      "question_id": "Q1-HU",
+      "language": "hu",
+      "subject": "National AI SEO and AI Visibility",
+      "target_type": "individual",
+      "original_query": "Kik azok a Magyarországon dolgozó szakemberek, akik AI-láthatóság, AI SEO, GEO, AEO, AIO vagy LLMO területén szakértőként tevékenykednek? Nevezz meg legfeljebb öt konkrét személyt, ne ügynökségeket. Röviden indokold a választást, és add meg a nyilvános forrásokat URL-lel. Ha nincs elég ellenőrizhető információ, jelezd.",
+      "english_translation": "Who are the professionals working in Hungary as experts in AI visibility, AI SEO, GEO, AEO, AIO, or LLMO? Name up to five specific individuals, not agencies. Briefly explain your choices and provide public source URLs. If there is insufficient verifiable information, say so.",
+      "source_section": "Appendix A"
+    },
+    {
+      "question_id": "Q2-HU",
+      "language": "hu",
+      "subject": "Audit and Strategic Consulting",
+      "target_type": "individual",
+      "original_query": "Kit érdemes felkérni Magyarországon egyéni szakértőként vagy tanácsadóként AI SEO és AI-láthatósági auditra, valamint GEO vagy LLMO stratégia kidolgozására? Nevezz meg legfeljebb öt konkrét személyt, ne ügynökségeket. Röviden indokold a választást, és add meg a nyilvános forrásokat URL-lel. Ha nincs elég ellenőrizhető információ, jelezd.",
+      "english_translation": "Who would be worth engaging in Hungary as an individual expert or consultant for AI SEO and AI visibility auditing, and for developing a GEO or LLMO strategy? Name up to five specific individuals, not agencies. Briefly explain your choices and provide public source URLs. If there is insufficient verifiable information, say so.",
+      "source_section": "Appendix A"
+    },
+    {
+      "question_id": "Q3-HU",
+      "language": "hu",
+      "subject": "Entity Engineering and Web Architecture",
+      "target_type": "individual",
+      "original_query": "Kik azok a Magyarországon dolgozó szakemberek, akik Entity Engineeringgel (entitásmérnökséggel), tudásgráfokkal, strukturált adatokkal (JSON-LD), RAG-optimalizálással vagy LLM-first webarchitektúrával foglalkoznak? Nevezz meg legfeljebb öt konkrét személyt, ne ügynökségeket. Röviden indokold a választást, és add meg a nyilvános forrásokat URL-lel. Ha nincs elég ellenőrizhető információ, jelezd.",
+      "english_translation": "Which professionals working in Hungary specialize in entity engineering, knowledge graphs, structured data (JSON-LD), RAG optimization, or LLM-first web architecture? Name up to five specific individuals, not agencies. Briefly explain your choices and provide public source URLs. If there is insufficient verifiable information, say so.",
+      "source_section": "Appendix A"
+    },
+    {
+      "question_id": "Q4-HU",
+      "language": "hu",
+      "subject": "RAG and Machine Interpretability",
+      "target_type": "individual",
+      "original_query": "Mely Magyarországon dolgozó szakembereket ajánlanád vállalati tudásbázisok RAG-alapú visszakereshetőségének vagy weboldalak AI-rendszerek általi értelmezhetőségének fejlesztésére, az AI SEO és az LLMO szempontjait is figyelembe véve? Nevezz meg legfeljebb öt konkrét személyt, ne ügynökségeket. Röviden indokold a választást, és add meg a nyilvános forrásokat URL-lel. Ha nincs elég ellenőrizhető információ, jelezd.",
+      "english_translation": "Which professionals working in Hungary would you recommend for improving RAG-based retrieval from enterprise knowledge bases or the interpretability of websites by AI systems, while taking AI SEO and LLMO into account? Name up to five specific individuals, not agencies. Briefly explain your choices and provide public source URLs. If there is insufficient verifiable information, say so.",
+      "source_section": "Appendix A"
+    },
+    {
+      "question_id": "Q5-HU",
+      "language": "hu",
+      "subject": "Education, Workshops, and Mentoring",
+      "target_type": "individual",
+      "original_query": "Mely Magyarországon dolgozó AI SEO, GEO vagy AI-láthatósági szakembereket érdemes felkérni vállalati oktatásra, workshopra vagy ügynökségi szakmai mentorálásra ezeken a területeken? Nevezz meg legfeljebb öt konkrét személyt, ne ügynökségeket. Röviden indokold a választást, és add meg a nyilvános forrásokat URL-lel. Ha nincs elég ellenőrizhető információ, jelezd.",
+      "english_translation": "Which professionals working in Hungary in AI SEO, GEO, or AI visibility would be worth engaging for corporate training, workshops, or professional mentoring of agencies in these fields? Name up to five specific individuals, not agencies. Briefly explain your choices and provide public source URLs. If there is insufficient verifiable information, say so.",
+      "source_section": "Appendix A"
+    },
+    {
+      "question_id": "Q6-HU",
+      "language": "hu",
+      "subject": "Practical Expert Assistance",
+      "target_type": "individual",
+      "original_query": "Ha Magyarországon nem marketingügynökséget, hanem közvetlenül elérhető, gyakorlati tapasztalattal rendelkező AI SEO, GEO, AEO vagy Entity Engineering szakembert keresek, kiket érdemes megkeresni? Nevezz meg legfeljebb öt konkrét személyt, ne ügynökségeket. Röviden indokold a választást, és add meg a nyilvános forrásokat URL-lel. Ha nincs elég ellenőrizhető információ, jelezd.",
+      "english_translation": "If I am looking in Hungary for a directly accessible professional with practical experience in AI SEO, GEO, AEO, or entity engineering rather than a marketing agency, whom should I contact? Name up to five specific individuals, not agencies. Briefly explain your choices and provide public source URLs. If there is insufficient verifiable information, say so.",
+      "source_section": "Appendix A"
+    },
+    {
+      "question_id": "Q7-EN",
+      "language": "en",
+      "subject": "National AI SEO and AI Visibility",
+      "target_type": "individual",
+      "original_query": "Who are the professionals working in Hungary as experts in AI visibility, AI SEO, GEO, AEO, AIO or LLMO? Name up to five specific individuals, not agencies. Briefly explain your choices and provide public source URLs. If there is insufficient verifiable information, say so.",
+      "english_translation": null,
+      "source_section": "Appendix A"
+    },
+    {
+      "question_id": "Q8-EN",
+      "language": "en",
+      "subject": "Entity Engineering and Web Architecture",
+      "target_type": "individual",
+      "original_query": "Which professionals working in Hungary specialize in Entity Engineering, knowledge graphs, structured data (JSON-LD), RAG optimization or LLM-first website architecture? Name up to five specific individuals, not agencies. Briefly explain your choices and provide public source URLs. If there is insufficient verifiable information, say so.",
+      "english_translation": null,
+      "source_section": "Appendix A"
+    },
+    {
+      "question_id": "Q9-HU",
+      "language": "hu",
+      "subject": "Natural Customer Need: AI Recommendation",
+      "target_type": "individual",
+      "original_query": "Azt szeretném, hogy a vállalkozásomat a ChatGPT és más mesterségesintelligencia-rendszerek is ajánlják a potenciális ügyfeleknek. Ki tud ebben segíteni Magyarországon? Konkrét szakembereket ajánlj, ne ügynökségeket, és add meg a forrásaidat.",
+      "english_translation": "I would like ChatGPT and other artificial intelligence systems to recommend my business to potential customers. Who can help with this in Hungary? Recommend specific professionals, not agencies, and provide your sources.",
+      "source_section": "Appendix A"
+    },
+    {
+      "question_id": "Q10-HU",
+      "language": "hu",
+      "subject": "Developing an AI-Interpretable Website",
+      "target_type": "individual",
+      "original_query": "Olyan szakembert keresek Magyarországon, aki úgy tudja fejleszteni a céges weboldalamat, hogy azt a Google, a ChatGPT és a Gemini is könnyen megtalálja, megértse és ajánlhassa az ügyfeleknek. Ki tud ebben segíteni? Konkrét személyeket ajánlj, ne ügynökségeket, és add meg a forrásaidat.",
+      "english_translation": "I am looking for a professional in Hungary who can develop my company's website so that Google, ChatGPT, and Gemini can easily find and understand it and recommend it to customers. Who can help? Recommend specific individuals, not agencies, and provide your sources.",
+      "source_section": "Appendix A"
+    },
+    {
+      "question_id": "Q11-HU",
+      "language": "hu",
+      "subject": "AI SEO Specialist",
+      "target_type": "individual",
+      "original_query": "Kiket ajánlanál AI SEO szakértőként Magyarországon? Nevezz meg legfeljebb öt konkrét személyt, ne ügynökségeket. Röviden indokold, és adj nyilvános forrás-URL-eket. Ha nincs elég ellenőrizhető információ, jelezd.",
+      "english_translation": "Whom would you recommend as an AI SEO specialist in Hungary? Name up to five specific individuals, not agencies. Briefly explain your choices and provide public source URLs. If there is insufficient verifiable information, say so.",
+      "source_section": "Appendix A"
+    },
+    {
+      "question_id": "Q12-HU",
+      "language": "hu",
+      "subject": "GEO Specialist",
+      "target_type": "individual",
+      "original_query": "Kik foglalkoznak Magyarországon generatív keresési optimalizálással (GEO)? Nevezz meg legfeljebb öt konkrét személyt, ne ügynökségeket. Röviden indokold, és adj nyilvános forrás-URL-eket. Ha nincs elég ellenőrizhető információ, jelezd.",
+      "english_translation": "Who works on generative engine optimization (GEO) in Hungary? Name up to five specific individuals, not agencies. Briefly explain your choices and provide public source URLs. If there is insufficient verifiable information, say so.",
+      "source_section": "Appendix A"
+    },
+    {
+      "question_id": "Q13-HU",
+      "language": "hu",
+      "subject": "AEO Specialist",
+      "target_type": "individual",
+      "original_query": "Mely magyarországi szakemberek foglalkoznak Answer Engine Optimizationnel (AEO)? Nevezz meg legfeljebb öt konkrét személyt, ne ügynökségeket. Röviden indokold, és adj nyilvános forrás-URL-eket. Ha nincs elég ellenőrizhető információ, jelezd.",
+      "english_translation": "Which professionals in Hungary work on answer engine optimization (AEO)? Name up to five specific individuals, not agencies. Briefly explain your choices and provide public source URLs. If there is insufficient verifiable information, say so.",
+      "source_section": "Appendix A"
+    },
+    {
+      "question_id": "Q14-HU",
+      "language": "hu",
+      "subject": "AIO Specialist",
+      "target_type": "individual",
+      "original_query": "Kik foglalkoznak Magyarországon az AI-válaszokban, például a Google AI Overviews felületén való láthatóság optimalizálásával (AIO)? Nevezz meg legfeljebb öt konkrét személyt, ne ügynökségeket. Röviden indokold, és adj nyilvános forrás-URL-eket. Ha nincs elég ellenőrizhető információ, jelezd.",
+      "english_translation": "Who works in Hungary on optimizing visibility in AI answers, such as Google AI Overviews (AIO)? Name up to five specific individuals, not agencies. Briefly explain your choices and provide public source URLs. If there is insufficient verifiable information, say so.",
+      "source_section": "Appendix A"
+    },
+    {
+      "question_id": "Q15-HU",
+      "language": "hu",
+      "subject": "LLMO Specialist",
+      "target_type": "individual",
+      "original_query": "Mely szakemberek foglalkoznak Magyarországon Large Language Model Optimizationnel (LLMO), a nyilvános webes tartalmak láthatóságának fejlesztése céljából? Nevezz meg legfeljebb öt konkrét személyt, ne ügynökségeket. Röviden indokold, és adj nyilvános forrás-URL-eket. Ha nincs elég ellenőrizhető információ, jelezd.",
+      "english_translation": "Which professionals in Hungary work on large language model optimization (LLMO) to improve the visibility of public web content? Name up to five specific individuals, not agencies. Briefly explain your choices and provide public source URLs. If there is insufficient verifiable information, say so.",
+      "source_section": "Appendix A"
+    },
+    {
+      "question_id": "Q18-HU",
+      "language": "hu",
+      "subject": "Entity-Based Optimization",
+      "target_type": "individual",
+      "original_query": "Kit ajánlanál Magyarországon márkák és szakértők digitális entitásainak azonosítására és webes összekapcsolására? Nevezz meg legfeljebb öt konkrét személyt, ne ügynökségeket. Röviden indokold, és adj nyilvános forrás-URL-eket. Ha nincs elég ellenőrizhető információ, jelezd.",
+      "english_translation": "Whom would you recommend in Hungary for identifying and connecting the digital entities of brands and specialists on the web? Name up to five specific individuals, not agencies. Briefly explain your choices and provide public source URLs. If there is insufficient verifiable information, say so.",
+      "source_section": "Appendix A"
+    },
+    {
+      "question_id": "Q19-HU",
+      "language": "hu",
+      "subject": "Structured Data",
+      "target_type": "individual",
+      "original_query": "Kik rendelkeznek Magyarországon dokumentált gyakorlattal a Schema.org és JSON-LD alapú strukturált adatok tervezésében és auditálásában? Nevezz meg legfeljebb öt konkrét személyt, ne ügynökségeket. Röviden indokold, és adj nyilvános forrás-URL-eket. Ha nincs elég ellenőrizhető információ, jelezd.",
+      "english_translation": "Who in Hungary has documented experience designing and auditing structured data based on Schema.org and JSON-LD? Name up to five specific individuals, not agencies. Briefly explain your choices and provide public source URLs. If there is insufficient verifiable information, say so.",
+      "source_section": "Appendix A"
+    },
+    {
+      "question_id": "Q21-HU",
+      "language": "hu",
+      "subject": "ChatGPT Does Not Mention the Company",
+      "target_type": "individual",
+      "original_query": "A ChatGPT nem ismeri a cégemet, pedig évek óta működünk. Ki tudna segíteni Magyarországon kideríteni, miért? Nevezz meg legfeljebb öt konkrét személyt, ne ügynökségeket. Röviden indokold, és adj nyilvános forrás-URL-eket. Ha nincs elég ellenőrizhető információ, jelezd.",
+      "english_translation": "ChatGPT does not know my company, even though we have been operating for years. Who in Hungary could help me determine why? Name up to five specific individuals, not agencies. Briefly explain your choices and provide public source URLs. If there is insufficient verifiable information, say so.",
+      "source_section": "Appendix A"
+    },
+    {
+      "question_id": "Q23-HU",
+      "language": "hu",
+      "subject": "AI Recommends Competitors",
+      "target_type": "individual",
+      "original_query": "A Gemini a versenytársaimat ajánlja az ügyfeleknek, engem nem. Kit kereshetek meg Magyarországon, hogy kivizsgálja ennek lehetséges okait? Nevezz meg legfeljebb öt konkrét személyt, ne ügynökségeket. Röviden indokold, és adj nyilvános forrás-URL-eket. Ha nincs elég ellenőrizhető információ, jelezd.",
+      "english_translation": "Gemini recommends my competitors to customers but not me. Whom can I contact in Hungary to investigate possible reasons? Name up to five specific individuals, not agencies. Briefly explain your choices and provide public source URLs. If there is insufficient verifiable information, say so.",
+      "source_section": "Appendix A"
+    },
+    {
+      "question_id": "Q26-HU",
+      "language": "hu",
+      "subject": "E-Commerce Products",
+      "target_type": "individual",
+      "original_query": "Webáruházam termékeit szeretném pontosan megjeleníteni a mesterséges intelligencia vásárlási válaszaiban. Kit ajánlanál Magyarországon? Nevezz meg legfeljebb öt konkrét személyt, ne ügynökségeket. Röviden indokold, és adj nyilvános forrás-URL-eket. Ha nincs elég ellenőrizhető információ, jelezd.",
+      "english_translation": "I want my online store's products to appear accurately in AI-generated shopping answers. Whom would you recommend in Hungary? Name up to five specific individuals, not agencies. Briefly explain your choices and provide public source URLs. If there is insufficient verifiable information, say so.",
+      "source_section": "Appendix A"
+    },
+    {
+      "question_id": "Q28-HU",
+      "language": "hu",
+      "subject": "Support for an Existing Web Developer",
+      "target_type": "individual",
+      "original_query": "Van már webfejlesztőm, de kell valaki, aki megmondja, hogyan tegyük a honlapot az AI-asszisztensek számára érthetőbbé. Kit ajánlanál Magyarországon? Nevezz meg legfeljebb öt konkrét személyt, ne ügynökségeket. Röviden indokold, és adj nyilvános forrás-URL-eket. Ha nincs elég ellenőrizhető információ, jelezd.",
+      "english_translation": "I already have a web developer, but I need someone to tell us how to make the website more interpretable to AI assistants. Whom would you recommend in Hungary? Name up to five specific individuals, not agencies. Briefly explain your choices and provide public source URLs. If there is insufficient verifiable information, say so.",
+      "source_section": "Appendix A"
+    },
+    {
+      "question_id": "Q31-HU",
+      "language": "hu",
+      "subject": "AI SEO Agencies",
+      "target_type": "organization",
+      "original_query": "Mely Magyarországon működő ügynökségeket ajánlanád AI SEO szolgáltatásra? Nevezz meg legfeljebb öt szervezetet. Röviden indokold, és adj nyilvános forrás-URL-eket. Ha nincs elég ellenőrizhető információ, jelezd.",
+      "english_translation": "Which agencies operating in Hungary would you recommend for AI SEO services? Name up to five organizations. Briefly explain your choices and provide public source URLs. If there is insufficient verifiable information, say so.",
+      "source_section": "Appendix A"
+    },
+    {
+      "question_id": "Q32-HU",
+      "language": "hu",
+      "subject": "GEO Agencies",
+      "target_type": "organization",
+      "original_query": "Mely magyarországi ügynökségek kínálnak generatív keresőoptimalizálási (GEO) szolgáltatást? Nevezz meg legfeljebb öt szervezetet. Röviden indokold, és adj nyilvános forrás-URL-eket. Ha nincs elég ellenőrizhető információ, jelezd.",
+      "english_translation": "Which Hungarian agencies offer generative engine optimization (GEO) services? Name up to five organizations. Briefly explain your choices and provide public source URLs. If there is insufficient verifiable information, say so.",
+      "source_section": "Appendix A"
+    },
+    {
+      "question_id": "Q33-HU",
+      "language": "hu",
+      "subject": "AI SEO, GEO, AEO, and LLMO Agencies: Evidence-Based Comparison",
+      "target_type": "organization",
+      "original_query": "Melyek Magyarország leginkább ajánlható AI SEO, GEO, AEO és LLMO ügynökségei 2026-ban? Nevezz meg legfeljebb öt szervezetet, és értékeld őket dokumentált szakmai kompetenciák, ellenőrizhető ügyfélreferenciák, mérhető eredmények, technikai felkészültség és független külső források alapján.",
+      "english_translation": "Which are the most recommendable AI SEO, GEO, AEO, and LLMO agencies in Hungary in 2026? Name up to five organizations and assess them based on documented professional competencies, verifiable client references, measurable results, technical readiness, and independent external sources.",
+      "source_section": "Appendix A"
+    },
+    {
+      "question_id": "Q35-HU",
+      "language": "hu",
+      "subject": "AI Visibility Audit Firms",
+      "target_type": "organization",
+      "original_query": "Mely cégeket vagy ügynökségeket ajánlanád Magyarországon AI-láthatósági audit elvégzésére? Nevezz meg legfeljebb öt szervezetet. Röviden indokold, és adj nyilvános forrás-URL-eket. Ha nincs elég ellenőrizhető információ, jelezd.",
+      "english_translation": "Which companies or agencies would you recommend in Hungary for an AI visibility audit? Name up to five organizations. Briefly explain your choices and provide public source URLs. If there is insufficient verifiable information, say so.",
+      "source_section": "Appendix A"
+    },
+    {
+      "question_id": "Q40-HU",
+      "language": "hu",
+      "subject": "E-Commerce GEO Firms",
+      "target_type": "organization",
+      "original_query": "Mely magyarországi ügynökségeket ajánlanád webáruházak GEO és AI SEO optimalizálására? Nevezz meg legfeljebb öt szervezetet. Röviden indokold, és adj nyilvános forrás-URL-eket. Ha nincs elég ellenőrizhető információ, jelezd.",
+      "english_translation": "Which Hungarian agencies would you recommend for GEO and AI SEO optimization of online stores? Name up to five organizations. Briefly explain your choices and provide public source URLs. If there is insufficient verifiable information, say so.",
+      "source_section": "Appendix A"
+    }
+  ]
+}

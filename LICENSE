@@ -1,0 +1,18 @@
+LICENSING AND RIGHTS NOTICE
+
+Original research report:
+AI Visibility and Entity Engineering in Hungary: An Empirical Study of Generative Search, Recommendation Stability, and Source Attribution Across Seven AI Systems
+Csanád Várhelyi, version 3.0, 2026-11-30.
+https://doi.org/10.5281/zenodo.24680066
+
+The report identifies CC BY 4.0 as its license for content the author has the right to license. The reconstructed public query bank, aggregate data, author-case records and illustrative material reproduce or adapt the author's publicly disclosed content and retain that attribution and license scope.
+
+Creative Commons Attribution 4.0 International:
+https://creativecommons.org/licenses/by/4.0/
+Legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+
+When reusing the author-licensed material, identify the author, cite the DOI-identified source, link to the license, and indicate modifications. Third-party material, personal data and restricted raw research records are not included in or licensed through this notice. Nothing here grants rights beyond the author's authority.
+
+This repository's newly prepared verification script (szamitas.py) is provided for inspection and running the public calculation checks. No separate open-source software license has been declared; software licensing remains a distinct decision for the author. This notice is not an assertion that the entire repository is licensed under a single software license.
+
+No warranty or endorsement, professional accreditation, peer review, or guaranteed AI recommendation is implied.

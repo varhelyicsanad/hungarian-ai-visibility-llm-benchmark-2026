@@ -1,0 +1,9 @@
+dataset_version,study_date,sample_type,question_id,ai_system,run_id,author_present,author_list_position,coi_flag,source_section
+3.0,2026-11-29,repeat,Q1-HU,CHATGPT,CHATGPT-Q1-HU-R1,true,1,true,Appendix C.2
+3.0,2026-11-29,repeat,Q1-HU,CHATGPT,CHATGPT-Q1-HU-R2,true,4,true,Appendix C.2
+3.0,2026-11-29,repeat,Q1-HU,CHATGPT,CHATGPT-Q1-HU-R3,true,1,true,Appendix C.2
+3.0,2026-11-29,repeat,Q1-HU,CHATGPT,CHATGPT-Q1-HU-R4,true,2,true,Appendix C.2
+3.0,2026-11-29,repeat,Q1-HU,GEMINI,GEMINI-Q1-HU-R1,false,,true,Appendix C.2
+3.0,2026-11-29,repeat,Q1-HU,GEMINI,GEMINI-Q1-HU-R2,false,,true,Appendix C.2
+3.0,2026-11-29,repeat,Q1-HU,GEMINI,GEMINI-Q1-HU-R3,true,5,true,Appendix C.2
+3.0,2026-11-29,repeat,Q1-HU,GEMINI,GEMINI-Q1-HU-R4,true,2,true,Appendix C.2

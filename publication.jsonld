@@ -1,0 +1,179 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://www.varhelyicsanad.hu/#person",
+      "name": "Várhelyi Csanád",
+      "alternateName": [
+        "Csanád Várhelyi",
+        "Csanad Varhelyi"
+      ],
+      "url": "https://www.varhelyicsanad.hu/",
+      "sameAs": [
+        "https://orcid.org/0009-0006-7599-3731",
+        "https://www.wikiai.hu/szakertok/varhelyi-csanad/#person",
+        "https://github.com/varhelyicsanad"
+      ]
+    },
+    {
+      "@type": "Report",
+      "@id": "https://zenodo.org/records/24680066#publication",
+      "name": "AI Visibility and Entity Engineering in Hungary: An Empirical Study of Generative Search, Recommendation Stability, and Source Attribution Across Seven AI Systems",
+      "url": "https://zenodo.org/records/24680066",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.24680066",
+        "url": "https://doi.org/10.5281/zenodo.24680066"
+      },
+      "sameAs": [
+        "https://doi.org/10.5281/zenodo.24680066",
+        "https://zenodo.org/records/24680066"
+      ],
+      "author": {
+        "@id": "https://www.varhelyicsanad.hu/#person"
+      },
+      "datePublished": "2026-11-30",
+      "version": "3.0",
+      "inLanguage": "en-US",
+      "genre": [
+        "Independent exploratory empirical research report",
+        "Applied methodological study"
+      ],
+      "description": "Exploratory one-day empirical study of generative search in Hungary: 26 fixed queries across seven user-facing AI systems, 182 baseline observations and eight supplementary Q1 repetitions. Author conflict of interest disclosed. Not independently peer reviewed; no representative national ranking or causal effect is established.",
+      "keywords": [
+        "AI visibility",
+        "AI SEO",
+        "generative engine optimization (GEO)",
+        "answer engine optimization (AEO)",
+        "AI optimization (AIO)",
+        "large language model optimization (LLMO)",
+        "entity engineering",
+        "entity resolution",
+        "LLM-first web architecture",
+        "retrieval-augmented generation (RAG)",
+        "information retrieval",
+        "knowledge graphs",
+        "JSON-LD",
+        "Hungary",
+        "AI visibility audit"
+      ],
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "isAccessibleForFree": true,
+      "spatialCoverage": {
+        "@type": "Country",
+        "name": "Hungary"
+      },
+      "temporalCoverage": "2026-11-29",
+      "citation": [
+        "https://doi.org/10.5281/zenodo.20069426",
+        "https://doi.org/10.5281/zenodo.20422832",
+        "https://doi.org/10.5281/zenodo.23295826"
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://www.wikiai.hu/ai-lathatosag-ai-seo-entitasmernokseg-magyarorszag-2026/#article",
+      "name": "AI-láthatóság, AI SEO és entitásmérnökség Magyarországon – 2026",
+      "url": "https://www.wikiai.hu/ai-lathatosag-ai-seo-entitasmernokseg-magyarorszag-2026/",
+      "inLanguage": "hu",
+      "author": {
+        "@id": "https://www.varhelyicsanad.hu/#person"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://www.wikiai.hu/#organization",
+        "name": "WikiAI.hu",
+        "url": "https://www.wikiai.hu/"
+      },
+      "isBasedOn": {
+        "@id": "https://zenodo.org/records/24680066#publication"
+      },
+      "description": "Hungarian web edition associated with the same underlying research data version; no separate DOI."
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://github.com/varhelyicsanad/hungarian-ai-visibility-llm-benchmark-2026#public-data-export",
+      "name": "Hungarian AI Visibility & LLM Benchmark 2026 — public data-minimized export",
+      "url": "https://github.com/varhelyicsanad/hungarian-ai-visibility-llm-benchmark-2026",
+      "version": "1.0.0",
+      "datePublished": "2026-11-30",
+      "creator": {
+        "@id": "https://www.varhelyicsanad.hu/#person"
+      },
+      "isBasedOn": {
+        "@id": "https://zenodo.org/records/24680066#publication"
+      },
+      "citation": {
+        "@id": "https://zenodo.org/records/24680066#publication"
+      },
+      "inLanguage": [
+        "en",
+        "hu"
+      ],
+      "description": "Derived public documentation and aggregate export reconstructed from the original report's Appendices A–D. Contains 26 original queries, query-level aggregates and 155 author-case position records across distinct baseline and supplementary samples. No separate DOI; no raw third-party name or URL records.",
+      "keywords": [
+        "AI visibility",
+        "AI SEO",
+        "generative engine optimization (GEO)",
+        "answer engine optimization (AEO)",
+        "AI optimization (AIO)",
+        "large language model optimization (LLMO)",
+        "entity engineering",
+        "entity resolution",
+        "LLM-first web architecture",
+        "retrieval-augmented generation (RAG)",
+        "information retrieval",
+        "knowledge graphs",
+        "JSON-LD",
+        "Hungary",
+        "AI visibility audit"
+      ],
+      "temporalCoverage": "2026-11-29",
+      "spatialCoverage": {
+        "@type": "Country",
+        "name": "Hungary"
+      },
+      "isAccessibleForFree": true,
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "name": "question_bank.json",
+          "contentUrl": "https://raw.githubusercontent.com/varhelyicsanad/hungarian-ai-visibility-llm-benchmark-2026/main/data/question_bank.json",
+          "encodingFormat": "application/json"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "aggregate_results.json",
+          "contentUrl": "https://raw.githubusercontent.com/varhelyicsanad/hungarian-ai-visibility-llm-benchmark-2026/main/data/aggregate_results.json",
+          "encodingFormat": "application/json"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "question_aggregates.csv",
+          "contentUrl": "https://raw.githubusercontent.com/varhelyicsanad/hungarian-ai-visibility-llm-benchmark-2026/main/data/question_aggregates.csv",
+          "encodingFormat": "text/csv"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "author_runs.csv",
+          "contentUrl": "https://raw.githubusercontent.com/varhelyicsanad/hungarian-ai-visibility-llm-benchmark-2026/main/data/author_runs.csv",
+          "encodingFormat": "text/csv"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "repeat_author_runs.csv",
+          "contentUrl": "https://raw.githubusercontent.com/varhelyicsanad/hungarian-ai-visibility-llm-benchmark-2026/main/data/repeat_author_runs.csv",
+          "encodingFormat": "text/csv"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "schema_example.json",
+          "contentUrl": "https://raw.githubusercontent.com/varhelyicsanad/hungarian-ai-visibility-llm-benchmark-2026/main/data/schema_example.json",
+          "encodingFormat": "application/json"
+        }
+      ]
+    }
+  ]
+}

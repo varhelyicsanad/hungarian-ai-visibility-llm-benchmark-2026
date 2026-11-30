@@ -1,0 +1,28 @@
+[
+  {
+    "id": "10.5281/zenodo.24680066",
+    "type": "report",
+    "title": "AI Visibility and Entity Engineering in Hungary: An Empirical Study of Generative Search, Recommendation Stability, and Source Attribution Across Seven AI Systems",
+    "author": [
+      {
+        "family": "Várhelyi",
+        "given": "Csanád"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          30
+        ]
+      ]
+    },
+    "publisher": "Zenodo",
+    "genre": "Independent exploratory empirical research report",
+    "edition": "3.0",
+    "DOI": "10.5281/zenodo.24680066",
+    "URL": "https://doi.org/10.5281/zenodo.24680066",
+    "language": "en-US"
+  }
+]
